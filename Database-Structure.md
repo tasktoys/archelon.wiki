@@ -15,7 +15,7 @@ User table name is `user`. It contains following columns.
 | Column          | Type    | Length | Null | Note                     |
 |:----------------|:--------|-------:|:----:|:-------------------------|
 | **id**          | BIGINT  |    20  |  NG  | Auto Increment           |
-| state           | INT     |     2  |  NG  | Active, Inactive, Banned |
+| state           | INT     |     2  |  NG  | Active, Inactive, Banned, Deleted |
 | name            | VARCHAR |    64  |  NG  |                          |
 | email           | VARCHAR |    64  |  NG  |                          |
 | password        | VARCHAR |    64  |  NG  | SHA-256 hashed value     |
@@ -59,7 +59,7 @@ User table name is `discussion`. It contains following columns.
 | **id**          | BIGINT    |    20  |  NG  | Auto Increment           |
 | _author_id_     | BIGINT    |    20  |  NG  | Reference User ID        |
 | _category_id_   | INT       |    11  |  NG  | Sub category id          |
-| state           | INT       |     2  |  NG  | Active, Inactive, Solved |
+| state           | INT       |     2  |  NG  | Active, Inactive, Solved, deleted |
 | create_time     | TIMESTAMP |        |  NG  |                          |
 | update_time     | TIMESTAMP |        |  OK  |                          |
 | subject         | VARCHAR   |    64  |  NG  |                          |
