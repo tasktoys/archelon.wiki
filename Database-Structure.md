@@ -81,7 +81,7 @@ Discussion content is a POJO (Plain Old Java Object), it can convert for JSON fo
 | subject         | String     | NG   |                          |
 | posts           | List<Post> | NG   |                          |
 
-### Post
+### DiscussionContent$Post
 
 | Field           | Type       | Null | Note                     |
 |:----------------|:-----------|:----:|:-------------------------|
