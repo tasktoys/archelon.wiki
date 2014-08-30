@@ -10,6 +10,7 @@ Archelon uses some popular technology in the world.
 
 * **Java EE 7** -- general coding language.
 * **Spring Framework 4.0** -- Web application framework.
+ * Spring Data MongoDB -- MongoDB interaction.
 * **JavaMail** -- Validate e-mail address.
 * **Apache Commons** -- Miscellaneous libraries.
  * Commons Codec -- Hash algorithm.
