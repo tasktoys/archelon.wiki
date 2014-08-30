@@ -4,7 +4,7 @@ Archelon uses some popular technology in the world.
 
 * **Apache Tomcat 8** -- Application server.
 * **MySQL** -- Relational database engine.
-* MongoDB -- (pending)
+* **MongoDB** -- Manage discussion data.
 
 ### Application Platform
 
