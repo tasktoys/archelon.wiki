@@ -52,7 +52,7 @@ User table name is `category_sub`. It contains following columns.
 
 ## Discussion Table
 
-User table name is `discussion`. It contains following columns.
+Discussion table name is `discussion`. It contains following columns.
 
 | Column          | Type      | Length | Null | Note                     |
 |:----------------|:----------|-------:|:----:|:-------------------------|
@@ -66,4 +66,27 @@ User table name is `discussion`. It contains following columns.
 | participants    | INT       |    11  |  NG  | Number of participants   |
 | posts           | INT       |    11  |  NG  | Number of posts          |
 
-NOTE: discussion data for MongoDB.
+NOTE: Discussion contents are placed in MongoDB.
+
+## Discussion Content
+
+Discussion content is a POJO (Plain Old Java Object), it can convert for JSON format automatically.
+
+### DiscussionContent
+
+| Field           | Type       | Null | Note                     |
+|:----------------|:-----------|:----:|:-------------------------|
+| **_id**         | String     | NG   | MongoDB Object ID        |
+| discussionId    | String     | NG   |                          |
+| subject         | String     | NG   |                          |
+| posts           | List<Post> | NG   |                          |
+
+### Post
+
+| Field           | Type       | Null | Note                     |
+|:----------------|:-----------|:----:|:-------------------------|
+| authorId        | long       | NG   |                          |
+| description     | String     | NG   |                          |
+| math            | String     | OK   |                          |
+| fig             | String     | OK   |                          |
+| svg             | String     | OK   |                          |
