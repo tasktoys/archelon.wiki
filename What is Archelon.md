@@ -24,3 +24,6 @@ Equation editor, Figure editor, Code editor, ... EVEYTHING!
 Archelon has a connection to widely used SNS, twitter and facebook.
 Your everyday life is smoothly connected to this World Wide Academy without any border.
 
+Archelon changes your studying experience drastically.
+You can learn your interesting subjects more enthusiastic, impressive and efficiently.
+In the near future, the definition of "study" will be revised!
