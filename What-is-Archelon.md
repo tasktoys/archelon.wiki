@@ -20,4 +20,7 @@ Archelon observes your activity and finds your features, for example, interest a
 You can find someone who has an interest of your problem from people having close features.
 
 Archelon provides you a rich interface to input your opinion into World Wide Web.
-Equation editor, Figure editor, code editor, ... EVEYTHING!
+Equation editor, Figure editor, Code editor, ... EVEYTHING!
+Archelon has a connection to widely used SNS, twitter and facebook.
+Your everyday life is smoothly connected to this World Wide Academy without any border.
+
