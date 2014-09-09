@@ -15,4 +15,5 @@ Everybody is busy for different problems!
 How can you find a doppelganger of you?
 Use Archelon!
 
-In Archelon, you can 
+In Archelon, you can ask a question, discuss about your topic, make a project to do, et cetera.
+Archelon observes your activity and finds your features, for example, interest area, level of understanding and growth rate.
