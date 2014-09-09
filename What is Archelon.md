@@ -17,3 +17,6 @@ Use Archelon!
 
 In Archelon, you can ask a question, discuss about your topic, make a project to do, et cetera.
 Archelon observes your activity and finds your features, for example, interest area, level of understanding and growth rate.
+You can find someone who has an interest of your problem from people having close features.
+
+For this purpose, Archelon provides you rich editor to input your opinion into World Wide Web.
