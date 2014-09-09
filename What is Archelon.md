@@ -5,7 +5,7 @@ Sometimes, it is small, other times, it is gigantic.
 If you get trouble with your problem, see the others do.
 There might be someone who is working with the similar problem of yours.
 Help him.
-Two is better than one, you can find a solution.
+Two heads are better than one, you can find a solution.
 Now you learn new insight into your problem.
 The problem is gone.
 What the ideal!
@@ -15,3 +15,4 @@ Everybody is busy for different problems!
 How can you find a doppelganger of you?
 Use Archelon!
 
+In Archelon, you can 
