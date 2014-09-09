@@ -9,3 +9,7 @@ Two is better than one, you can find a solution.
 Now you learn new insight into your problem.
 The problem is gone.
 What the ideal!
+
+However, the world is not ideal.
+Everybody is busy for different problems!
+
