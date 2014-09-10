@@ -2,12 +2,34 @@ Archelon is an ideal Academy.
 
 Life is made of temptations.
 Sometimes, it is small, other times, it is gigantic.
+
+![](https://raw.github.com/wiki/tAsktoys/Archelon/images/fig1.png)
+
 If you get trouble with your problem, see the others do.
 There might be someone who is working with the similar problem of yours.
+
+![](https://raw.github.com/wiki/tAsktoys/Archelon/images/fig2.png)
+
 Help him.
+
+![](https://raw.github.com/wiki/tAsktoys/Archelon/images/fig3.png)
+
 Two heads are better than one, you can find a solution.
+
+
+
+![](https://raw.github.com/wiki/tAsktoys/Archelon/images/fig4.png)
+
+
 Now you learn new insight into your problem.
+
+![](https://raw.github.com/wiki/tAsktoys/Archelon/images/fig5.png)
+
+
 The problem is gone.
+
+![](https://raw.github.com/wiki/tAsktoys/Archelon/images/fig6.png)
+
 What the ideal!
 
 However, the world is not ideal.
