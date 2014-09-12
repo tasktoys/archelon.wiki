@@ -59,7 +59,7 @@ Discussion table name is `discussion`. It contains following columns.
 | **id**          | BIGINT    |    20  |  NG  | Auto Increment           |
 | _author_id_     | BIGINT    |    20  |  NG  | Reference User ID        |
 | _category_id_   | INT       |    11  |  NG  | Sub category id          |
-| state           | INT       |     2  |  NG  | Active, Inactive, Solved, Deleted |
+| state           | INT       |     2  |  NG  | Active, Inactive, Solved, Closed |
 | create_time     | TIMESTAMP |        |  NG  |                          |
 | update_time     | TIMESTAMP |        |  OK  |                          |
 | subject         | VARCHAR   |    64  |  NG  |                          |
