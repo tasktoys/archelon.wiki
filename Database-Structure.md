@@ -15,7 +15,7 @@ User table name is `user`. It contains following columns.
 | Column          | Type    | Length | Null | Note                     |
 |:----------------|:--------|-------:|:----:|:-------------------------|
 | **id**          | BIGINT  |    20  |  NG  | Auto Increment           |
-| state           | INT     |     2  |  NG  | Active, Inactive, Banned, Deleted |
+| state           | INT     |     2  |  NG  | Active, Inactive, Banned, withdrew |
 | name            | VARCHAR |    64  |  NG  |                          |
 | email           | VARCHAR |    64  |  NG  |                          |
 | password        | VARCHAR |    64  |  NG  | SHA-256 hashed value     |
