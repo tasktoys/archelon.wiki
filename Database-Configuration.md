@@ -69,6 +69,22 @@ CREATE TABLE `discussion` (
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
 ```
 
+Create activity table statement:
+```sql
+CREATE TABLE `activity` (
+  `id` bigint(20) NOT NULL AUTO_INCREMENT,
+  `activity_type` int(3) NOT NULL,
+  `user_id` bigint(20) NOT NULL,
+  `created_time` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00',
+  `target_discussion_id` bigint(20),
+  `target_user_id` bigint(20),
+  `target_discussion_content_id` varchar(24),
+  `target_post` int(11),
+  PRIMARY KEY (`id`),
+  CONSTRAINT `activity_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `user` (`id`),
+  CONSTRAINT `activity_ibfk_2` FOREIGN KEY (`target_discussion_id`) REFERENCES `discussion` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
+```
 ## Archelon configuration
 
 Archelon requires information of your database environment. The configuration format is Java Properties "key=value".
