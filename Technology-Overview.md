@@ -8,7 +8,7 @@ Archelon uses some popular technology in the world.
 
 ### Application Platform
 
-* **Java EE 7** -- general coding language.
+* **Java SE 8** -- general coding language.
 * **Spring Framework 4.0** -- Web application framework.
  * Spring Data MongoDB -- MongoDB interaction.
 * **JavaMail** -- Validate e-mail address.
