@@ -24,7 +24,7 @@ Archelon uses some popular technology in the world.
 
 ### Development Platform
 
-* **NetBeans 8** -- Integrated Development Environment.
-* **Apache Ant** -- Build engine.
+* **IntelliJ IDEA** -- Integrated Development Environment.
+* **Gradle** -- Build engine.
 * **Jenkins** -- Continuous Integration engine.
 * **JUnit 4** -- Unit Test framework.
